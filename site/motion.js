@@ -20,7 +20,7 @@
         raf = 0;
         const scrollLength = Math.max(1, hero.getBoundingClientRect().height * 0.84);
         const progress = Math.max(0, Math.min(1, window.scrollY / scrollLength));
-        $('scroll-year').textContent = String(1940 + Math.round(86 * progress));
+        $('scroll-year').textContent = String(1961 + Math.round(59 * progress));
         hero.style.setProperty('--heat-intensity', String((progress * .28).toFixed(3)));
       }
       function onScroll() {
@@ -67,15 +67,15 @@
       if (difference) difference.classList.add(report.difference.observed_difference > 0 ? 'is-heat' : 'is-cool');
     }
 
-    // One neutral slot for each year, 1940-2026. Optional year_stripes is a
+    // One neutral slot for each year, 1961-2020. Optional year_stripes is a
     // display-only interface: the UI accepts only already verified precomputed
     // labels and colors; it does not derive anomalies or classify temperatures.
     const track = $('stripe-track');
     const readout = $('stripe-readout');
     const tooltip = $('stripe-tooltip');
     if (track && readout) {
-      const startYear = 1940;
-      const endYear = 2026;
+      const startYear = 1961;
+      const endYear = 2020;
       const count = endYear - startYear + 1;
       const safeColors = new Set([
         '#0B4F8A', '#2C99D6', '#BFE3F5', '#F8FAFC',
